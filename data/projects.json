@@ -1,0 +1,152 @@
+{
+    "easy": [
+        {
+            "title": "Pixel Art Canvas",
+            "description": "Create a retro 8-bit drawing tool where users can click pixels to paint, choose colors, and export their masterpieces.",
+            "tech": [
+                "html",
+                "css",
+                "javascript"
+            ],
+            "funFactor": "Unleash your inner artist and create pixel perfect sprites!",
+            "learningOutcome": "Master CSS Grid layouts and efficient DOM event delegation.",
+            "estimatedHours": 4
+        },
+        {
+            "title": "Mood Ring Web App",
+            "description": "An interactive experience that changes the entire site's theme and aura based on user sentiment or selected vibes.",
+            "tech": [
+                "html",
+                "css",
+                "javascript"
+            ],
+            "funFactor": "Digital magic that reflects your current mindset through color and light.",
+            "learningOutcome": "Advanced CSS variables and dynamic theme switching.",
+            "estimatedHours": 3
+        },
+        {
+            "title": "GitHub Profile README Generator",
+            "description": "A tool that takes user input and generates a stunning, markdown-ready profile page with badges and stats.",
+            "tech": [
+                "react",
+                "javascript",
+                "html"
+            ],
+            "funFactor": "Level up your GitHub presence with a professional look in seconds.",
+            "learningOutcome": "String manipulation and complex markdown templating.",
+            "estimatedHours": 5
+        },
+        {
+            "title": "Interactive Periodic Table",
+            "description": "Explore the elements with hover effects, detailed data popups, and family-based filtering.",
+            "tech": [
+                "javascript",
+                "html",
+                "css"
+            ],
+            "funFactor": "Chemistry becomes cool when it's interactive and beautifully animated.",
+            "learningOutcome": "Data filtering and responsive interactive components.",
+            "estimatedHours": 6
+        }
+    ],
+    "moderate": [
+        {
+            "title": "AI Meme Generator",
+            "description": "Upload any image or use a template, and let AI suggest the perfect caption based on the scene.",
+            "tech": [
+                "python",
+                "react",
+                "javascript"
+            ],
+            "funFactor": "Turn your friends into memes with zero effort and maximum laughs.",
+            "learningOutcome": "Integrating Gemini API for vision-based reasoning.",
+            "estimatedHours": 8
+        },
+        {
+            "title": "Personal Analytics Dashboard",
+            "description": "Visualize your own habit data, sleep cycles, or mood trends with stunning glassmorphism charts.",
+            "tech": [
+                "react",
+                "chart.js",
+                "javascript"
+            ],
+            "funFactor": "Decode your life and spot trends you never knew existed.",
+            "learningOutcome": "Implementing complex data visualization libraries.",
+            "estimatedHours": 10
+        },
+        {
+            "title": "Browser Extension: Focus Mode",
+            "description": "A productivity tool that blocks distracting sites and plays lofi beats to help you stay in the zone.",
+            "tech": [
+                "javascript",
+                "html",
+                "css"
+            ],
+            "funFactor": "Finally win the war against procrastination with your own custom tool.",
+            "learningOutcome": "Browser extension APIs and background script management.",
+            "estimatedHours": 7
+        },
+        {
+            "title": "Spotify Playlist Aura",
+            "description": "Analyze your top tracks and generate a visual 'aura' or landscape that represents your musical taste.",
+            "tech": [
+                "react",
+                "node.js",
+                "spotify-api"
+            ],
+            "funFactor": "See what your music actually looks like through generative art.",
+            "learningOutcome": "OAuth authentication and third-party API integration.",
+            "estimatedHours": 12
+        }
+    ],
+    "difficult": [
+        {
+            "title": "Multiplayer Drawing Game",
+            "description": "A real-time 'guess the drawing' game where players compete globally in private or public rooms.",
+            "tech": [
+                "node.js",
+                "socket.io",
+                "react"
+            ],
+            "funFactor": "Bring people together for chaotic, real-time drawing fun.",
+            "learningOutcome": "Real-time synchronization using WebSockets and room management.",
+            "estimatedHours": 20
+        },
+        {
+            "title": "Personal AI Code Tutor",
+            "description": "An IDE-like interface that explains code snippets, suggests fixes, and answers technical questions instantly.",
+            "tech": [
+                "next.js",
+                "typescript",
+                "gemini-api"
+            ],
+            "funFactor": "Having a senior developer in your pocket 24/7.",
+            "learningOutcome": "Prompt engineering and complex state management in Next.js.",
+            "estimatedHours": 18
+        },
+        {
+            "title": "Voice-Controlled Smart Mirror Dashboard",
+            "description": "Build the interface for a futuristic smart mirror that responds to voice commands and displays real-time widgets.",
+            "tech": [
+                "electron",
+                "react",
+                "web-speech-api"
+            ],
+            "funFactor": "Protagonist vibes every morning when you talk to your mirror.",
+            "learningOutcome": "Voice recognition APIs and desktop application development.",
+            "estimatedHours": 25
+        },
+        {
+            "title": "Decentralized Reputation System",
+            "description": "A transparent voting and rating system built on blockchain principles for trustless communities.",
+            "tech": [
+                "solidity",
+                "react",
+                "ethers.js"
+            ],
+            "funFactor": "Building the future of trust in an untrusting digital world.",
+            "learningOutcome": "Smart contract development and Web3 integration.",
+            "estimatedHours": 24
+        }
+    ]
+}

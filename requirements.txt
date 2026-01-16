@@ -1,2 +1,0 @@
-# No Flask needed for Vercel serverless functions
-# Python standard library is sufficient
